@@ -1,0 +1,21 @@
+name: Data Nuggets
+maker: Data Nuggets, from Michigan State University's Kellogg Biological Station
+maker_type: College or university
+url: https://datanuggets.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+- Data and maps
+levels:
+- Middle school
+- High school
+- Undergraduate
+disciplines:
+- Bioscience
+- Environmental Science
+summary: Short classroom activities built on real datasets from working scientists, each with the scientist's story,
+  at several reading and math levels.
+review_note: Data Nuggets is NSF-funded; add an award number if found.
+checked: '2026-12-07'

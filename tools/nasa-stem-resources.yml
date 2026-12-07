@@ -1,0 +1,28 @@
+name: NASA STEM Learning Resources
+maker: NASA Office of STEM Engagement
+maker_type: Federal agency
+url: https://www.nasa.gov/learning-resources/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+- Video and media
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Astronomy & Space Science
+- Earth Science
+- Engineering
+- Physics
+languages:
+- English
+- Spanish
+summary: NASA's lessons, activities, videos, and educator guides by grade band, with Spanish-language materials
+  and ways to request classroom visits from NASA experts.
+checked: '2026-12-07'

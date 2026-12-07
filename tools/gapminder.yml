@@ -1,0 +1,23 @@
+name: Gapminder Tools
+maker: Gapminder Foundation
+maker_type: Reviewed nonprofit
+url: https://www.gapminder.org/tools/
+kind: Made for teaching
+access: Open
+license: CC BY 4.0 (data and charts)
+accounts: No account needed
+types:
+- Data and maps
+- Interactive
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Mathematics
+- Human Dimensions
+- Health Education
+summary: Animated bubble charts and maps of world data on health, income, population, and the environment, with
+  free teaching materials for fact-based thinking.
+checked: '2026-12-07'

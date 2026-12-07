@@ -1,0 +1,19 @@
+name: Data in the Classroom
+maker: National Oceanic and Atmospheric Administration (NOAA)
+maker_type: Federal agency
+url: https://dataintheclassroom.noaa.gov/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Data and maps
+- Lessons and curriculum
+levels:
+- Middle school
+- High school
+disciplines:
+- Earth Science
+- Environmental Science
+summary: Modules that walk students through real NOAA data on topics such as sea level, coral bleaching, and El
+  Niño, building from guided to independent analysis.
+checked: '2026-12-07'

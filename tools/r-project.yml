@@ -1,0 +1,21 @@
+name: R
+maker: The R Foundation
+maker_type: Open-source foundation
+url: https://www.r-project.org/
+kind: Research tool for teaching
+teaching_materials:
+- name: R for ecologists (Data Carpentry)
+  url: https://datacarpentry.github.io/R-ecology-lesson/
+  by: The Carpentries
+access: Open
+license: GPL-2.0 or later
+accounts: No account needed
+types:
+- Software
+levels:
+- Undergraduate
+- Graduate
+disciplines: []
+summary: The free statistics and graphics language used across research, with a huge ecosystem of packages for data
+  analysis.
+checked: '2026-12-07'

@@ -1,0 +1,18 @@
+name: CS Unplugged
+maker: Computer Science Education Research Group, University of Canterbury
+maker_type: College or university
+url: https://www.csunplugged.org/
+kind: Made for teaching
+access: Open
+license: CC BY-SA 4.0
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Elementary
+- Middle school
+disciplines:
+- Computing
+summary: Activities that teach computer science ideas such as binary numbers, algorithms, and data compression through
+  games and puzzles, with no computer needed.
+checked: '2026-12-07'

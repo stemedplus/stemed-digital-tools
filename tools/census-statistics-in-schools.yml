@@ -1,0 +1,19 @@
+name: Statistics in Schools
+maker: U.S. Census Bureau
+maker_type: Federal agency
+url: https://www.census.gov/programs-surveys/sis.html
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+- Data and maps
+levels:
+- Elementary
+- Middle school
+- High school
+disciplines:
+- Mathematics
+- Human Dimensions
+summary: Activities that use real Census Bureau data to teach math and statistics, organized by grade and standard.
+checked: '2026-12-07'

@@ -1,0 +1,18 @@
+name: OpenSciEd
+maker: OpenSciEd
+maker_type: Reviewed nonprofit
+url: https://www.openscied.org/
+kind: Made for teaching
+access: Open
+license: CC BY 4.0
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Middle school
+- High school
+disciplines:
+- Science Education
+summary: Full, field-tested science units for middle and high school, organized around phenomena students investigate,
+  free to download and adapt.
+checked: '2026-12-07'

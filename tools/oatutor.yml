@@ -1,0 +1,19 @@
+name: 'OATutor: Open Adaptive Tutor'
+maker: Computational Approaches to Human Learning lab, UC Berkeley School of Education
+maker_type: College or university
+url: https://github.com/CAHLR/OATutor
+kind: Made for teaching
+access: Open
+license: MIT (software); content CC BY
+accounts: No account needed
+types:
+- Software
+- Assessment
+levels:
+- Undergraduate
+disciplines:
+- Mathematics
+- Learning Science
+summary: An open-source adaptive tutoring system with a creative-commons library of college algebra and statistics
+  problems, hints, and scaffolds, built for teaching and learning sciences research. A Tools Competition finalist.
+checked: '2026-12-07'

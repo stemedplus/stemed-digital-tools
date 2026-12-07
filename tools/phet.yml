@@ -1,0 +1,30 @@
+name: PhET Interactive Simulations
+maker: PhET Interactive Simulations, University of Colorado Boulder
+maker_type: College or university
+url: https://phet.colorado.edu/
+kind: Made for teaching
+access: Open
+license: CC BY 4.0 (simulations)
+accounts: No account needed
+types:
+- Simulation
+- Interactive
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+disciplines:
+- Physics
+- Chemistry
+- Mathematics
+- Earth Science
+- Astronomy & Space Science
+- Bioscience
+languages:
+- English
+- Spanish
+phet: true
+summary: Research-based simulations that run in a browser, with teacher-submitted activities for each. Translated
+  into dozens of languages and built with accessibility features.
+checked: '2026-12-07'

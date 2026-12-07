@@ -1,0 +1,20 @@
+name: QUBES Hub
+maker: QUBES, with the BioQUEST Curriculum Consortium
+maker_type: Reviewed nonprofit
+url: https://qubeshub.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+- Software
+levels:
+- Undergraduate
+disciplines:
+- Bioscience
+- Mathematics
+summary: 'A home for quantitative biology teaching: shared modules, faculty mentoring networks, and browser-run
+  software, much of it openly licensed by its authors.'
+review_note: QUBES is NSF-funded; add an award number if one is found, and confirm the maker wording.
+checked: '2026-12-07'

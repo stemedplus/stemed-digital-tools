@@ -1,0 +1,21 @@
+name: Next-Generation Molecular Workbench
+maker: The Concord Consortium
+maker_type: Reviewed nonprofit
+url: https://mw.concord.org/nextgen/
+kind: Made for teaching
+access: Open
+license: MIT
+accounts: No account needed
+types:
+- Simulation
+levels:
+- Middle school
+- High school
+- Undergraduate
+disciplines:
+- Chemistry
+- Physics
+- Bioscience
+summary: Browser simulations of atoms and molecules for exploring states of matter, gas laws, chemical bonding,
+  and diffusion.
+checked: '2026-12-07'

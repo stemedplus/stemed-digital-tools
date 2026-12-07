@@ -1,0 +1,20 @@
+name: NetLogo
+maker: Center for Connected Learning and Computer-Based Modeling, Northwestern University
+maker_type: College or university
+url: https://ccl.northwestern.edu/netlogo/
+kind: Made for teaching
+access: Open
+license: GPL-2.0
+accounts: No account needed
+types:
+- Simulation
+- Software
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Graduate
+disciplines: []
+summary: An agent-based modeling environment with a large library of ready-to-run models across the sciences and
+  social sciences. Runs in a browser (NetLogo Web) or as a download.
+checked: '2026-12-07'

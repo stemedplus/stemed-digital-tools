@@ -1,0 +1,20 @@
+name: MIT OpenCourseWare
+maker: Massachusetts Institute of Technology
+maker_type: College or university
+url: https://ocw.mit.edu/
+kind: Made for teaching
+access: Open
+license: CC BY-NC-SA 4.0
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+- Video and media
+levels:
+- Undergraduate
+- Graduate
+- Informal and public
+disciplines: []
+summary: Materials from thousands of MIT courses, including syllabi, lecture notes, problem sets, exams, and video
+  lectures, free to use and adapt.
+checked: '2026-12-07'

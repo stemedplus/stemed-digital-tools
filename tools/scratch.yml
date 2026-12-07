@@ -1,0 +1,22 @@
+name: Scratch
+maker: Scratch Foundation, created at the MIT Media Lab
+maker_type: Open-source foundation
+url: https://scratch.mit.edu/
+kind: Made for teaching
+access: Open
+license: BSD-3-Clause (code); shared projects CC BY-SA 2.0
+accounts: No account needed
+types:
+- Software
+- Interactive
+levels:
+- Elementary
+- Middle school
+- High school
+- Informal and public
+disciplines:
+- Computing
+- 'STEAM: Arts+STEM'
+summary: A block-based language for making interactive stories, games, and animations, with educator guides. Anyone
+  can create without an account; saving and sharing projects take a free one.
+checked: '2026-12-07'

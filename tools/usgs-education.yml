@@ -1,0 +1,24 @@
+name: USGS Educational Resources
+maker: U.S. Geological Survey
+maker_type: Federal agency
+url: https://www.usgs.gov/educational-resources
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+- Data and maps
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Earth Science
+- Environmental Science
+- Bioscience
+summary: USGS lesson plans, maps, videos, and activities organized by topic and grade, drawing on the agency's research
+  in geology, water, ecosystems, and natural hazards.
+checked: '2026-12-07'

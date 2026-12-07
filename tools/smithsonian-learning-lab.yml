@@ -1,0 +1,22 @@
+name: Smithsonian Learning Lab
+maker: Smithsonian Office of Educational Technology
+maker_type: Federal agency
+url: https://learninglab.si.edu/
+kind: Made for teaching
+access: Free to use
+accounts: Free account for everyone
+types:
+- Collection
+- Interactive
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines: []
+summary: Millions of digitized Smithsonian objects, specimens, and media, with tools for teachers and students to
+  build, annotate, and share their own collections and lessons. Browsing needs no account.
+review_note: The Smithsonian is a trust instrumentality of the United States rather than a cabinet agency; confirm
+  Federal agency is the right label. Browsing needs no account; building collections does.
+checked: '2026-12-07'

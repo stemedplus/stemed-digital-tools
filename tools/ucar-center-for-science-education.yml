@@ -1,0 +1,23 @@
+name: UCAR Center for Science Education
+maker: University Corporation for Atmospheric Research (UCAR)
+maker_type: Reviewed nonprofit
+partners: Works with the NSF National Center for Atmospheric Research
+url: https://scied.ucar.edu/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+- Interactive
+- Simulation
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Earth Science
+- Environmental Science
+summary: Weather and climate activities, interactives, and background readings from the university consortium that
+  manages NSF's atmospheric research center.
+checked: '2026-12-07'

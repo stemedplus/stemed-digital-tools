@@ -1,0 +1,28 @@
+name: ImageJ
+maker: National Institutes of Health
+maker_type: Federal agency
+url: https://imagej.net/ij/
+kind: Research tool for teaching
+teaching_materials:
+- name: Using ImageJ in your laboratory course
+  url: https://ableweb.org/volumes/vol-36/?art=43
+  by: Association for Biology Laboratory Education (University of California, Irvine author)
+- name: Fiji/ImageJ image processing course
+  url: https://learning.rc.virginia.edu/courses/fiji-image-processing/introduction
+  by: University of Virginia Research Computing
+access: Open
+license: Public domain
+accounts: No account needed
+types:
+- Software
+levels:
+- High school
+- Undergraduate
+- Graduate
+disciplines:
+- Bioscience
+- Physics
+- Earth Science
+summary: NIH's public-domain image analysis program, widely used to measure cells, particles, and features in scientific
+  images. Fiji is a popular version with extra tools.
+checked: '2026-12-07'

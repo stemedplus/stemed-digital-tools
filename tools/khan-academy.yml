@@ -1,0 +1,28 @@
+name: Khan Academy
+maker: Khan Academy
+maker_type: Reviewed nonprofit
+url: https://www.khanacademy.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Video and media
+- Interactive
+- Assessment
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Mathematics
+- Physics
+- Chemistry
+- Bioscience
+- Computing
+summary: Videos and practice exercises with instant feedback across math and science, plus free classroom tools
+  for teachers. Watching needs no account; tracking progress needs a free one.
+review_note: Some Khan Academy features (such as its AI tutor) may cost money in some settings; confirm the free
+  core.
+checked: '2026-12-07'

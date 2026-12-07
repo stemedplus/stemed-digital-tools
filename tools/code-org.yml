@@ -1,0 +1,19 @@
+name: Code.org
+maker: Code.org
+maker_type: Reviewed nonprofit
+url: https://code.org/
+kind: Made for teaching
+access: Free to use
+accounts: Teacher account only
+types:
+- Lessons and curriculum
+- Software
+levels:
+- Elementary
+- Middle school
+- High school
+disciplines:
+- Computing
+summary: Free computer science courses for every grade, with lesson plans, a coding environment, and professional
+  learning for teachers.
+checked: '2026-12-07'

@@ -1,0 +1,17 @@
+name: LibreTexts
+maker: LibreTexts, based at the University of California, Davis
+maker_type: College or university
+url: https://libretexts.org/
+kind: Made for teaching
+access: Open
+license: Mostly CC BY and CC BY-NC-SA (varies by book)
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+levels:
+- Undergraduate
+disciplines: []
+summary: A large library of open college textbooks and course materials that instructors can remix, across the sciences,
+  math, engineering, and beyond.
+checked: '2026-12-07'

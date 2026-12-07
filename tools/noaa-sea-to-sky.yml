@@ -1,0 +1,24 @@
+name: NOAA Sea to Sky education resource database
+maker: National Oceanic and Atmospheric Administration (NOAA)
+maker_type: Federal agency
+url: https://www.noaa.gov/education/resources
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+- Data and maps
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Earth Science
+- Environmental Science
+- Bioscience
+summary: A searchable database of NOAA's own lessons, data activities, videos, and posters, plus work from NOAA
+  grantees and partners. NOAA staff review everything in it, and grantee materials must be free.
+checked: '2026-12-07'

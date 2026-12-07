@@ -1,0 +1,29 @@
+name: QGIS
+maker: QGIS.ORG Association, an Open Source Geospatial Foundation (OSGeo) project
+maker_type: Open-source foundation
+url: https://qgis.org/
+kind: Research tool for teaching
+teaching_materials:
+- name: QGIS Training Manual
+  url: https://docs.qgis.org/latest/en/docs/training_manual/index.html
+  by: The QGIS project
+- name: QGIS tutorial from an ecology and evolutionary biology workshop
+  url: http://mltconsecol.github.io/QGIS-Tutorial/
+  by: Mike Treglia, Texas A&M University program
+access: Open
+license: GPL-2.0
+accounts: No account needed
+types:
+- Software
+- Data and maps
+levels:
+- High school
+- Undergraduate
+- Graduate
+disciplines:
+- Earth Science
+- Environmental Science
+- Human Dimensions
+summary: Full-featured, free desktop GIS used in research and government, for making maps and analyzing spatial
+  data. Pairs with the official training manual.
+checked: '2026-12-07'

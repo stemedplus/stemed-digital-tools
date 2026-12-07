@@ -1,0 +1,23 @@
+name: The GLOBE Program
+maker: The GLOBE Program, sponsored by NASA
+maker_type: Federal agency
+partners: Supported by NSF, NOAA, and the U.S. Department of State
+url: https://www.globe.gov/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Data and maps
+- Lessons and curriculum
+levels:
+- Elementary
+- Middle school
+- High school
+- Informal and public
+disciplines:
+- Earth Science
+- Environmental Science
+summary: An international science and education program where students collect environmental observations, add them
+  to a shared global database, and use the data in investigations. Contributing data takes a free account.
+review_note: Confirm the sponsor wording on GLOBE's About page.
+checked: '2026-12-07'

@@ -1,0 +1,22 @@
+name: TeachEngineering
+maker: TeachEngineering, hosted by the University of Colorado Boulder
+maker_type: College or university
+url: https://www.teachengineering.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+awards:
+- agency: NSF
+  id: '1544495'
+types:
+- Lessons and curriculum
+levels:
+- Elementary
+- Middle school
+- High school
+disciplines:
+- Engineering
+- Science Education
+summary: A digital library of free, standards-aligned K-12 engineering lessons and hands-on activities, written
+  largely by engineering faculty, graduate students, and teachers, mostly using inexpensive supplies.
+checked: '2026-12-07'

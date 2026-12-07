@@ -1,0 +1,13 @@
+name: Correct a listing
+description: Something on a listing is wrong or out of date.
+title: "Update: "
+labels: ["update tool"]
+body:
+  - type: input
+    id: listing
+    attributes: {label: "Which listing?"}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: "What should change?", description: "Include a link that shows the correct information if you can."}
+    validations: {required: true}

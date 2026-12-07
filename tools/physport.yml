@@ -1,0 +1,18 @@
+name: PhysPort
+maker: American Association of Physics Teachers
+maker_type: Professional society
+url: https://www.physport.org/
+kind: Made for teaching
+access: Free to use
+accounts: Teacher account only
+types:
+- Assessment
+- Collection
+levels:
+- High school
+- Undergraduate
+disciplines:
+- Physics
+summary: Research-based teaching methods and validated physics assessments, with guides to using them. Verified
+  educators get access to the assessments themselves.
+checked: '2026-12-07'

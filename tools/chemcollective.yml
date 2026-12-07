@@ -1,0 +1,18 @@
+name: ChemCollective
+maker: Carnegie Mellon University
+maker_type: College or university
+url: https://chemcollective.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Virtual lab
+- Simulation
+levels:
+- High school
+- Undergraduate
+disciplines:
+- Chemistry
+summary: Virtual chemistry labs and scenario-based problems where students choose reagents and glassware and design
+  their own experiments.
+checked: '2026-12-07'

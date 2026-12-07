@@ -1,0 +1,20 @@
+name: ComPADRE Digital Library
+maker: American Association of Physics Teachers and American Physical Society
+maker_type: Professional society
+url: https://www.compadre.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Simulation
+levels:
+- High school
+- Undergraduate
+- Graduate
+disciplines:
+- Physics
+- Astronomy & Space Science
+summary: A digital library of physics and astronomy teaching materials, including Open Source Physics simulations
+  and collections for students and teachers.
+checked: '2026-12-07'

@@ -1,0 +1,22 @@
+name: OpenStax
+maker: OpenStax, Rice University
+maker_type: College or university
+url: https://openstax.org/
+kind: Made for teaching
+access: Open
+license: CC BY 4.0 (most books)
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- High school
+- Undergraduate
+disciplines:
+- Bioscience
+- Chemistry
+- Physics
+- Mathematics
+- Astronomy & Space Science
+summary: Peer-reviewed, openly licensed textbooks for intro college and Advanced Placement courses, free online
+  and as PDFs.
+checked: '2026-12-07'

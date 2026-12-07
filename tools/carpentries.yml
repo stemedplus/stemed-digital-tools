@@ -1,0 +1,17 @@
+name: The Carpentries lessons
+maker: The Carpentries
+maker_type: Reviewed nonprofit
+url: https://carpentries.org/
+kind: Made for teaching
+access: Open
+license: CC BY 4.0
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Undergraduate
+- Graduate
+disciplines: []
+summary: Community-built, peer-reviewed lessons that teach researchers coding and data skills (Python, R, the shell,
+  Git, spreadsheets, and more), each designed for hands-on workshops.
+checked: '2026-12-07'

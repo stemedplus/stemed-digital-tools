@@ -1,0 +1,18 @@
+name: CourseSource
+maker: CourseSource, a peer-reviewed open-access journal hosted on QUBES
+maker_type: Reviewed nonprofit
+url: https://www.coursesource.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Undergraduate
+disciplines:
+- Bioscience
+- Physics
+summary: A peer-reviewed, open-access journal of classroom-tested lessons for college biology and physics, each
+  aligned with learning goals developed by professional societies and including all slides, worksheets, and assessments.
+review_note: A peer-reviewed open-access journal; confirm Reviewed nonprofit is the right label.
+checked: '2026-12-07'

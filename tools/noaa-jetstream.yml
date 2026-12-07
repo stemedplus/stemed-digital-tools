@@ -1,0 +1,19 @@
+name: 'JetStream: An Online School for Weather'
+maker: National Weather Service (NOAA)
+maker_type: Federal agency
+url: https://www.noaa.gov/jetstream
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Earth Science
+summary: The National Weather Service's free course on how weather works, with lessons and activities from the atmosphere
+  to forecasting and safety.
+checked: '2026-12-07'

@@ -1,0 +1,22 @@
+name: Zooniverse
+maker: Zooniverse, led by the University of Oxford and the Adler Planetarium
+maker_type: College or university
+url: https://www.zooniverse.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Interactive
+- Data and maps
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Astronomy & Space Science
+- Bioscience
+- Earth Science
+summary: 'People-powered research: students classify galaxies, animals in camera-trap photos, and more for real
+  research projects. A classroom section has lessons built on the projects.'
+checked: '2026-12-07'

@@ -1,0 +1,19 @@
+name: Bootstrap
+maker: Bootstrap, based at Brown University
+maker_type: College or university
+url: https://www.bootstrapworld.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+levels:
+- Middle school
+- High school
+disciplines:
+- Computing
+- Mathematics
+summary: Research-based modules that teach algebra, data science, and physics through programming, designed for
+  math, science, and computing classes.
+review_note: Confirm the home institution wording on Bootstrap's About page.
+checked: '2026-12-07'

@@ -1,0 +1,25 @@
+name: Project Jupyter
+maker: Project Jupyter, a NumFOCUS fiscally sponsored project
+maker_type: Open-source foundation
+url: https://jupyter.org/
+kind: Research tool for teaching
+teaching_materials:
+- name: Teaching and Learning with Jupyter
+  url: https://jupyter4edu.github.io/jupyter-edu-book/
+  by: Lorena A. Barba (George Washington University) and co-authors
+- name: Plotting and Programming in Python
+  url: https://swcarpentry.github.io/python-novice-gapminder/
+  by: The Carpentries
+access: Open
+license: BSD-3-Clause
+accounts: No account needed
+types:
+- Software
+levels:
+- High school
+- Undergraduate
+- Graduate
+disciplines: []
+summary: Notebooks that mix live code, equations, plots, and text, used across research and teaching for computational
+  lessons in any field.
+checked: '2026-12-07'

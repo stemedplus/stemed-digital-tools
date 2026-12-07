@@ -1,0 +1,22 @@
+name: App Inventor Mobile Data Science Toolkit
+maker: MIT RAISE (Responsible AI for Social Empowerment and Education)
+maker_type: College or university
+url: https://appinventor.mit.edu/explore/ai2/data_science_unit
+kind: Made for teaching
+access: Open
+license: Apache 2.0 (App Inventor)
+accounts: Free account for everyone
+types:
+- Software
+- Lessons and curriculum
+- Data and maps
+levels:
+- Middle school
+- High school
+disciplines:
+- Computing
+- Mathematics
+- Environmental Science
+summary: App Inventor components and lessons that let middle and high school students collect sensor and survey
+  data on phones and run their own data science investigations. A 2023-24 Tools Competition winner.
+checked: '2026-12-07'

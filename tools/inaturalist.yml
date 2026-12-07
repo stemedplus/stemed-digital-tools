@@ -1,0 +1,24 @@
+name: iNaturalist
+maker: iNaturalist, an independent nonprofit founded by the California Academy of Sciences and the National Geographic
+  Society
+maker_type: Reviewed nonprofit
+url: https://www.inaturalist.org/
+kind: Made for teaching
+access: Free to use
+accounts: Free account for everyone
+types:
+- Data and maps
+- Software
+levels:
+- Elementary
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Bioscience
+- Environmental Science
+summary: Record plants and animals with a phone, get identifications from a community of naturalists, and contribute
+  to biodiversity science. Has a teacher guide for class projects.
+review_note: Confirm the maker wording. Accounts for students under 13 need a teacher-managed setup.
+checked: '2026-12-07'

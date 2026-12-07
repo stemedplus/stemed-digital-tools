@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A STEMEd+ Digital Tools listing",
+  "description": "One free or open digital tool for STEM+ teaching, from a trusted maker. Summaries are written in our own words.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "maker", "maker_type", "url", "kind", "access", "accounts", "types", "levels", "summary", "checked"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 120},
+    "maker": {"type": "string", "minLength": 2, "maxLength": 200, "description": "Who makes and runs the tool, as they name themselves."},
+    "maker_type": {
+      "enum": ["Federal agency", "Federally funded project", "Professional society", "College or university",
+               "Reviewed nonprofit", "Open-source foundation", "University-led partnership"],
+      "description": "Which trusted group the maker belongs to. A tool led by a university and built with a company is a University-led partnership, and counts when it is open or free."
+    },
+    "partners": {"type": "string", "maxLength": 200, "description": "Other groups that build or fund it, such as a company partner."},
+    "url": {"type": "string", "format": "uri", "pattern": "^https?://"},
+    "kind": {"enum": ["Made for teaching", "Research tool for teaching"]},
+    "teaching_materials": {
+      "type": "array", "minItems": 1,
+      "description": "Free teaching materials from a trusted group. Required for a research tool.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "url", "by"],
+        "properties": {
+          "name": {"type": "string"},
+          "url": {"type": "string", "format": "uri", "pattern": "^https?://"},
+          "by": {"type": "string"}
+        }
+      }
+    },
+    "access": {"enum": ["Open", "Free to use"], "description": "Open: an open license or open source. Free to use: no cost, but not openly licensed."},
+    "license": {"type": "string", "maxLength": 80, "description": "The license, when it is open (e.g. CC BY 4.0, GPL-2.0)."},
+    "extras": {"type": "string", "maxLength": 200, "description": "Anything that costs money, labelled (e.g. optional paid printables)."},
+    "accounts": {"enum": ["No account needed", "Teacher account only", "Free account for everyone"]},
+    "awards": {
+      "type": "array", "minItems": 1,
+      "description": "Federal awards behind the tool. NSF awards are checked against NSF's award search.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["agency", "id"],
+        "properties": {
+          "agency": {"enum": ["NSF", "NASA", "NOAA", "NIH", "IES", "USDA", "DOE", "Other"]},
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9-]{4,30}$"}
+        }
+      }
+    },
+    "types": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"enum": ["Simulation", "Virtual lab", "Data and maps", "Lessons and curriculum", "Interactive",
+                         "Video and media", "Software", "Developer toolkit", "Assessment", "Collection"]}
+    },
+    "levels": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"enum": ["Elementary", "Middle school", "High school", "Undergraduate", "Graduate", "Informal and public"]}
+    },
+    "disciplines": {"type": "array", "uniqueItems": true, "description": "Leave empty for tools that serve every STEM+ field."},
+    "languages": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "summary": {"type": "string", "minLength": 20, "maxLength": 420},
+    "phet": {"type": "boolean", "description": "Show links to PhET's own browse pages by field."},
+    "review_note": {"type": "string", "maxLength": 300, "description": "A judgment call for a maintainer to confirm; shown to maintainers only."},
+    "checked": {"type": "string", "format": "date"}
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"const": "Research tool for teaching"}}}, "then": {"required": ["teaching_materials"]}},
+    {"if": {"properties": {"maker_type": {"const": "Federally funded project"}}}, "then": {"required": ["awards"]}},
+    {"if": {"properties": {"access": {"const": "Open"}}}, "then": {"required": ["license"]}}
+  ]
+}

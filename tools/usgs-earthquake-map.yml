@@ -1,0 +1,23 @@
+name: USGS Latest Earthquakes map
+maker: U.S. Geological Survey Earthquake Hazards Program
+maker_type: Federal agency
+url: https://earthquake.usgs.gov/earthquakes/map/
+kind: Research tool for teaching
+teaching_materials:
+- name: USGS Earthquake Hazards education resources
+  url: https://www.usgs.gov/programs/earthquake-hazards/education
+  by: U.S. Geological Survey
+access: Free to use
+accounts: No account needed
+types:
+- Data and maps
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Earth Science
+summary: The live map of earthquakes worldwide that USGS scientists use, filterable by size and time, with data
+  downloads for student analysis.
+checked: '2026-12-07'

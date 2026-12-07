@@ -1,0 +1,25 @@
+name: NASA WorldWind
+maker: NASA Ames Research Center
+maker_type: Federal agency
+url: https://worldwind.arc.nasa.gov/
+kind: Research tool for teaching
+teaching_materials:
+- name: Web WorldWind tutorials and examples
+  url: https://worldwind.arc.nasa.gov/web/
+  by: NASA WorldWind team
+access: Open
+license: Apache 2.0 (Web WorldWind)
+accounts: No account needed
+types:
+- Developer toolkit
+- Data and maps
+levels:
+- Undergraduate
+- Graduate
+disciplines:
+- Computing
+- Earth Science
+summary: NASA's open-source 3D virtual globe toolkit for building map and Earth-data apps in the browser, Java,
+  or Android. Best for courses where students build their own visualizations.
+review_note: Development has been quiet since 2022; check that the project is still supported.
+checked: '2026-12-07'

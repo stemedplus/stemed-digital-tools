@@ -1,0 +1,19 @@
+name: 'SERC: Science Education Resource Center'
+maker: Science Education Resource Center at Carleton College
+maker_type: College or university
+url: https://serc.carleton.edu/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Collection
+- Lessons and curriculum
+levels:
+- High school
+- Undergraduate
+disciplines:
+- Earth Science
+- Environmental Science
+summary: Thousands of peer-shared teaching activities and pedagogy guides for college science, with deep collections
+  in the geosciences and many community-reviewed sets.
+checked: '2026-12-07'

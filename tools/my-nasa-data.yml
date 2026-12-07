@@ -1,0 +1,19 @@
+name: My NASA Data
+maker: NASA Langley Research Center
+maker_type: Federal agency
+url: https://mynasadata.larc.nasa.gov/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Data and maps
+- Lessons and curriculum
+levels:
+- Middle school
+- High school
+disciplines:
+- Earth Science
+- Environmental Science
+summary: Lesson plans and a map-based data viewer that help students analyze NASA mission data about the atmosphere,
+  oceans, land, ice, and Earth as a system.
+checked: '2026-12-07'

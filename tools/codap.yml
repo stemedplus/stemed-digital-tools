@@ -1,0 +1,21 @@
+name: 'CODAP: Common Online Data Analysis Platform'
+maker: The Concord Consortium
+maker_type: Reviewed nonprofit
+url: https://codap.concord.org/
+kind: Made for teaching
+access: Open
+license: MIT
+accounts: No account needed
+types:
+- Software
+- Data and maps
+levels:
+- Middle school
+- High school
+- Undergraduate
+disciplines:
+- Mathematics
+- Science Education
+summary: 'A free, browser-based data analysis tool designed for students: drag data into linked tables, graphs,
+  and maps to explore patterns without code.'
+checked: '2026-12-07'

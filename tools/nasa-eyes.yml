@@ -1,0 +1,21 @@
+name: NASA's Eyes
+maker: NASA Jet Propulsion Laboratory
+maker_type: Federal agency
+url: https://eyes.nasa.gov/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Interactive
+- Simulation
+levels:
+- Middle school
+- High school
+- Undergraduate
+- Informal and public
+disciplines:
+- Astronomy & Space Science
+- Earth Science
+summary: 3D browser apps for flying through the solar system, following NASA spacecraft, and watching Earth-observing
+  satellites in real time.
+checked: '2026-12-07'

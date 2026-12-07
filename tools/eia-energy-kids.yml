@@ -1,0 +1,19 @@
+name: Energy Kids
+maker: U.S. Energy Information Administration
+maker_type: Federal agency
+url: https://www.eia.gov/kids/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Lessons and curriculum
+- Interactive
+levels:
+- Elementary
+- Middle school
+disciplines:
+- Environmental Science
+- Physics
+summary: Readings, games, and teacher guides about energy sources, how energy is used, and its effects on the environment,
+  built on the agency's own energy data.
+checked: '2026-12-07'

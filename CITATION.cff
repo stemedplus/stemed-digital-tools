@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+title: "STEMEd+ Digital Tools"
+authors:
+  - name: "STEMEd+ Commons"
+license: MIT
+repository-code: "https://github.com/stemedplus/stemed-digital-tools"
+url: "https://stemedplus.github.io/stemed-digital-tools/"

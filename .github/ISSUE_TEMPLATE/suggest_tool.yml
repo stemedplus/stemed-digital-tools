@@ -1,0 +1,61 @@
+name: Suggest a tool
+description: A free or open digital tool for STEM+ teaching from a trusted maker.
+title: "Add: "
+labels: ["add tool"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! We list free digital tools for STEM+ teaching made by a federal agency, a federally funded
+        project, a professional society, an accredited college or university, or a nonprofit whose materials
+        have expert review. A tool led by a university and built with a company counts when it is open or free.
+        A maintainer checks the tool before listing it. Once added, it shows on the board within 24 hours
+        (the board updates once a day).
+  - type: input
+    id: name
+    attributes: {label: "Tool name", placeholder: "e.g. PhET Interactive Simulations"}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: "Link to the tool"}
+    validations: {required: true}
+  - type: input
+    id: maker
+    attributes: {label: "Who makes it", placeholder: "e.g. University of Colorado Boulder"}
+    validations: {required: true}
+  - type: dropdown
+    id: maker_type
+    attributes:
+      label: What kind of maker?
+      options: ["Federal agency", "Federally funded project", "Professional society", "College or university",
+                "Nonprofit with expert review", "Open-source foundation", "University-led partnership (with a company)", "Not sure"]
+    validations: {required: true}
+  - type: input
+    id: award
+    attributes: {label: "Federal award number, if federally funded", placeholder: "e.g. NSF 2141655"}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of tool
+      options: ["Made for teaching", "Research tool that is widely taught"]
+  - type: input
+    id: materials
+    attributes: {label: "For a research tool: link to free teaching materials from a trusted group"}
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost and license
+      options: ["Openly licensed or open source", "Free to use (not openly licensed)", "Free core with paid extras", "Not sure"]
+  - type: dropdown
+    id: accounts
+    attributes:
+      label: Do students need an account?
+      options: ["No account needed", "Only the teacher needs one", "Everyone needs a free account", "Not sure"]
+  - type: checkboxes
+    id: levels
+    attributes:
+      label: Levels
+      options: [{label: Elementary}, {label: Middle school}, {label: High school}, {label: Undergraduate}, {label: Graduate}, {label: Informal and public}]
+  - type: textarea
+    id: summary
+    attributes: {label: "What it does", description: "A sentence or two in your own words."}

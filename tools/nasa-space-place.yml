@@ -1,0 +1,23 @@
+name: NASA Space Place
+maker: NASA
+maker_type: Federal agency
+url: https://spaceplace.nasa.gov/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Interactive
+- Video and media
+- Lessons and curriculum
+levels:
+- Elementary
+- Informal and public
+disciplines:
+- Astronomy & Space Science
+- Earth Science
+languages:
+- English
+- Spanish
+summary: Games, hands-on activities, articles, and short videos about space and Earth science for elementary-age
+  learners, in English and Spanish, with pages for teachers and families.
+checked: '2026-12-07'

@@ -1,0 +1,21 @@
+name: HHMI BioInteractive
+maker: Howard Hughes Medical Institute
+maker_type: Reviewed nonprofit
+url: https://www.biointeractive.org/
+kind: Made for teaching
+access: Free to use
+accounts: No account needed
+types:
+- Video and media
+- Interactive
+- Lessons and curriculum
+- Data and maps
+levels:
+- High school
+- Undergraduate
+disciplines:
+- Bioscience
+- Environmental Science
+summary: Films, interactive media, data activities, and lessons built with working scientists, on topics from evolution
+  and ecology to genetics and disease.
+checked: '2026-12-07'
