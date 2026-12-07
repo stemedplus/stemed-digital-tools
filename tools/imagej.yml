@@ -7,8 +7,8 @@ teaching_materials:
 - name: Using ImageJ in your laboratory course
   url: https://ableweb.org/volumes/vol-36/?art=43
   by: Association for Biology Laboratory Education (University of California, Irvine author)
-- name: Fiji/ImageJ image processing course
-  url: https://learning.rc.virginia.edu/courses/fiji-image-processing/introduction
+- name: Introduction to Fiji/ImageJ (short course)
+  url: https://learning.rc.virginia.edu/courses/fiji-image-processing/
   by: University of Virginia Research Computing
 access: Open
 license: Public domain
