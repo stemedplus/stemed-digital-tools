@@ -37,6 +37,7 @@
     function fact(term, val) { if (!val) return; var dd = node('dd'); if (typeof val === 'string') dd.textContent = val; else dd.appendChild(val); dl.appendChild(node('dt', '', term)); dl.appendChild(dd); }
     fact('Partners', i.partners);
     fact('Cost', i.extras ? 'Free. ' + i.extras + '.' : 'Free');
+    if (i.ads && i.ads.length) fact('Ads', i.ads.join('; ') + ' (no tracking)');
     fact('License', i.access === 'Open' ? i.license : 'Free to use (not openly licensed)');
     fact('Accounts', i.accounts);
     if (i.awards.length) {
@@ -68,6 +69,7 @@
     var tags = node('div', 'tags');
     tags.appendChild(node('span', 'tag kind', i.kind));
     tags.appendChild(node('span', 'tag ' + (i.access === 'Open' ? 'open' : 'st'), i.access === 'Open' ? 'Openly licensed' : 'Free to use'));
+    if (i.ads && i.ads.length) tags.appendChild(node('span', 'tag ads', 'Has ads'));
     if (i.all_fields) tags.appendChild(node('span', 'tag', 'All STEM+ fields'));
     else i.disciplines.forEach(function (x) { tags.appendChild(node('span', 'tag', x)); });
     i.types.concat(i.levels).forEach(function (x) { tags.appendChild(node('span', 'tag k', x)); });

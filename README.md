@@ -15,10 +15,10 @@ A tool is listed only if it meets all of these:
    materials have expert review. For open-source software, governance by a nonprofit foundation
    counts. A tool led by a university and built with a company counts when it is open or free.
    An **independent developer** (a named person or small team, not a company) counts too, when a
-   maintainer has confirmed on the tool's own pages that it has **no ads**, **no advertising or
-   tracking cookies**, **nothing to buy** (no premium plan or upsells), and **doesn't sell or share
-   users' data**, and that it has a privacy policy and a way to reach the developer. Nothing
-   predatory or for-profit is listed. If any of that changes, the listing comes down.
+   maintainer has confirmed on the tool's own pages that it has **no advertising or tracking
+   cookies**, **nothing to buy** (no premium plan or upsells), and **doesn't sell or share users'
+   data**, and that it has a privacy policy and a way to reach the developer. No companies, and
+   nothing predatory. If any of that changes, the listing comes down.
 2. **Free.** The core of the tool costs nothing. Anything that costs money is labelled (`extras`).
 3. **Open or free, said plainly.** `access: Open` means an open license or open source (name it
    in `license`); `access: Free to use` means no cost but not openly licensed.
@@ -26,6 +26,10 @@ A tool is listed only if it meets all of these:
    widely taught, listed only with free `teaching_materials` from a trusted group.
 5. **Still working.** Links are checked weekly, NSF award numbers are confirmed with NSF, and
    every listing gets a yearly review.
+6. **Ads, only without tracking, and never for K-12.** A tool may show a few kinds of ads:
+   non-personalised display ads, sponsor messages, or ads for the developer's other work. Its
+   listing says **Has ads** and names the kind (`ads`). Personalised (tracking) ads are never
+   allowed, and a tool with ads is not listed for elementary, middle, or high school.
 
 ## No scraping
 
@@ -66,7 +70,6 @@ An Independent developer's listing also records what a maintainer confirmed, and
 
 ```yaml
 independent:
-  no_ads: true
   no_tracking: true
   no_paid_tiers: true
   no_data_sale: true
@@ -74,7 +77,8 @@ independent:
   contact: https://example.org/contact/
 ```
 
-Optional: `partners`, `extras`, `awards` (`- {agency: NSF, id: "1544495"}`), `teaching_materials`
+Optional: `partners`, `extras`, `ads` (`[Non-personalised display ads]`, `[Sponsor messages]`, or
+`[Ads for the developer's other work]`), `awards` (`- {agency: NSF, id: "1544495"}`), `teaching_materials`
 (`- {name, url, by}`), `languages`, `review_note`. The full rules are in
 [`schema/tool.schema.json`](schema/tool.schema.json), and every file is checked automatically.
 

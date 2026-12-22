@@ -95,6 +95,7 @@ def to_record(slug: str, e: dict, today: dt.date) -> dict:
         "access": e["access"],
         "license": e.get("license", ""),
         "extras": e.get("extras", ""),
+        "ads": e.get("ads", []),
         "accounts": e["accounts"],
         "awards": e.get("awards", []),
         "types": e["types"],

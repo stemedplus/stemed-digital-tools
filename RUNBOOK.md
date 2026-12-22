@@ -13,9 +13,14 @@
 words, set `checked` to today. If anything is a judgment call, add a `review_note`.
 
 **An independent developer's tool:** open its home page, privacy policy, and terms yourself and
-confirm each `independent` item: no ads (look for an ad network in the privacy policy, such as
-Google AdSense), no advertising or tracking cookies, nothing to buy, no sale or sharing of data, a
-privacy policy, and a contact. If any is not true, decline it kindly and invite them back if it
+confirm each `independent` item: no advertising or tracking cookies, nothing to buy, no sale or
+sharing of data, a privacy policy, and a contact.
+
+**Ads (any maker):** read the privacy policy for an ad network. Google AdSense shows personalised
+(tracking) ads unless the site has switched them off, and a policy that says vendors "use cookies to
+serve ads based on your prior visits" means tracking ads: not listed. Non-personalised ads, sponsor
+messages, and ads for the developer's own work can be listed, with `ads` naming the kind, and only for
+Undergraduate, Graduate, or Informal and public. If any is not true, decline it kindly and invite them back if it
 changes. Recheck these at the yearly review.
 
 **For maintainers list:** at the foot of the site. Fix the listing or the note, then delete the

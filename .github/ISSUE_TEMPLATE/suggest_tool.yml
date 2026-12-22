@@ -37,11 +37,18 @@ body:
       label: "For an independent developer: is all of this true?"
       description: "We list tools from independent developers only when every box is true. We check each one on the tool's own pages."
       options:
-        - label: "No ads of any kind (including ad networks such as Google AdSense)"
-        - label: "No advertising or tracking cookies"
+        - label: "No advertising or tracking cookies, and no personalised (tracking) ads"
         - label: "Nothing to buy: no premium plan, upsells, or paid add-ons"
         - label: "Users' data is not sold or shared"
         - label: "There is a privacy policy and a way to contact the developer"
+  - type: dropdown
+    id: ads
+    attributes:
+      label: Does the tool show ads?
+      description: "Tools with personalised (tracking) ads aren't listed. Tools with other ads are listed with a Has ads label, but not for K-12."
+      options: ["No ads", "Non-personalised display ads", "Sponsor messages", "Ads for the developer's other work",
+                "Personalised (tracking) ads", "Not sure"]
+    validations: {required: true}
   - type: input
     id: award
     attributes: {label: "Federal award number, if federally funded", placeholder: "e.g. NSF 2141655"}
