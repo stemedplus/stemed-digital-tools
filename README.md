@@ -14,6 +14,11 @@ A tool is listed only if it meets all of these:
    check), a professional society, an accredited college or university, or a nonprofit whose
    materials have expert review. For open-source software, governance by a nonprofit foundation
    counts. A tool led by a university and built with a company counts when it is open or free.
+   An **independent developer** (a named person or small team, not a company) counts too, when a
+   maintainer has confirmed on the tool's own pages that it has **no ads**, **no advertising or
+   tracking cookies**, **nothing to buy** (no premium plan or upsells), and **doesn't sell or share
+   users' data**, and that it has a privacy policy and a way to reach the developer. Nothing
+   predatory or for-profit is listed. If any of that changes, the listing comes down.
 2. **Free.** The core of the tool costs nothing. Anything that costs money is labelled (`extras`).
 3. **Open or free, said plainly.** `access: Open` means an open license or open source (name it
    in `license`); `access: Free to use` means no cost but not openly licensed.
@@ -42,7 +47,8 @@ name: PhET Interactive Simulations
 maker: PhET Interactive Simulations, University of Colorado Boulder
 maker_type: College or university   # Federal agency, Federally funded project, Professional society,
                                     # College or university, Reviewed nonprofit, Open-source foundation,
-                                    # University-led partnership
+                                    # University-led partnership, Independent developer
+                                    # (an Independent developer also needs `independent`: see below)
 url: https://phet.colorado.edu/
 kind: Made for teaching             # or Research tool for teaching (then teaching_materials is required)
 access: Open                        # or Free to use
@@ -54,6 +60,18 @@ disciplines: [Physics, Chemistry, Mathematics, Earth Science, Astronomy & Space 
 phet: true
 summary: Research-based simulations that run in a browser, with teacher-submitted activities for each.
 checked: 2026-12-07
+```
+
+An Independent developer's listing also records what a maintainer confirmed, and can have no `extras`:
+
+```yaml
+independent:
+  no_ads: true
+  no_tracking: true
+  no_paid_tiers: true
+  no_data_sale: true
+  privacy_policy: https://example.org/privacy/
+  contact: https://example.org/contact/
 ```
 
 Optional: `partners`, `extras`, `awards` (`- {agency: NSF, id: "1544495"}`), `teaching_materials`

@@ -76,6 +76,24 @@ class ListingRules(unittest.TestCase):
         write(self.dir, "b")
         self.assertTrue(any("same link" in p for p in self.problems()))
 
+    def test_independent_developer_needs_the_independent_checks(self):
+        write(self.dir, "i", maker_type="Independent developer", maker="Ada Example")
+        self.assertTrue(any("independent" in p for p in self.problems()))
+        checks = {"no_ads": True, "no_tracking": True, "no_paid_tiers": True, "no_data_sale": True,
+                  "privacy_policy": "https://example.org/privacy/", "contact": "https://example.org/contact/"}
+        write(self.dir, "i", maker_type="Independent developer", maker="Ada Example", independent=checks)
+        self.assertEqual(self.problems(), [])
+        write(self.dir, "i", maker_type="Independent developer", maker="Ada Example", independent=dict(checks, no_ads=False))
+        self.assertTrue(self.problems())   # ads: not listed
+        write(self.dir, "i", maker_type="Independent developer", maker="Ada Example", independent=checks,
+              extras="Pro plan, $5 a month")
+        self.assertTrue(self.problems())   # nothing to buy
+
+    def test_independent_checks_only_for_independent_developers(self):
+        write(self.dir, "u", independent={"no_ads": True, "no_tracking": True, "no_paid_tiers": True, "no_data_sale": True,
+                                          "privacy_policy": "https://example.org/privacy/", "contact": "x@example.org"})
+        self.assertTrue(self.problems())
+
     def test_company_maker_type_is_refused(self):
         write(self.dir, "c", maker_type="Company")
         self.assertTrue(self.problems())

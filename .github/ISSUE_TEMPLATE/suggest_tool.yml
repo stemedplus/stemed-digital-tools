@@ -28,8 +28,20 @@ body:
     attributes:
       label: What kind of maker?
       options: ["Federal agency", "Federally funded project", "Professional society", "College or university",
-                "Nonprofit with expert review", "Open-source foundation", "University-led partnership (with a company)", "Not sure"]
+                "Nonprofit with expert review", "Open-source foundation", "University-led partnership (with a company)",
+                "Independent developer (a person or small team, not a company)", "Not sure"]
     validations: {required: true}
+  - type: checkboxes
+    id: independent
+    attributes:
+      label: "For an independent developer: is all of this true?"
+      description: "We list tools from independent developers only when every box is true. We check each one on the tool's own pages."
+      options:
+        - label: "No ads of any kind (including ad networks such as Google AdSense)"
+        - label: "No advertising or tracking cookies"
+        - label: "Nothing to buy: no premium plan, upsells, or paid add-ons"
+        - label: "Users' data is not sold or shared"
+        - label: "There is a privacy policy and a way to contact the developer"
   - type: input
     id: award
     attributes: {label: "Federal award number, if federally funded", placeholder: "e.g. NSF 2141655"}

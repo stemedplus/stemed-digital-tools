@@ -12,6 +12,12 @@
 **Adding a tool:** check it against "What we include" in the README, write the summary in your own
 words, set `checked` to today. If anything is a judgment call, add a `review_note`.
 
+**An independent developer's tool:** open its home page, privacy policy, and terms yourself and
+confirm each `independent` item: no ads (look for an ad network in the privacy policy, such as
+Google AdSense), no advertising or tracking cookies, nothing to buy, no sale or sharing of data, a
+privacy policy, and a contact. If any is not true, decline it kindly and invite them back if it
+changes. Recheck these at the yearly review.
+
 **For maintainers list:** at the foot of the site. Fix the listing or the note, then delete the
 `review_note`.
 
