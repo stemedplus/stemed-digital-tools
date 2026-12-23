@@ -10,8 +10,8 @@
     "maker": {"type": "string", "minLength": 2, "maxLength": 200, "description": "Who makes and runs the tool, as they name themselves."},
     "maker_type": {
       "enum": ["Federal agency", "Federally funded project", "Professional society", "College or university",
-               "Reviewed nonprofit", "Open-source foundation", "University-led partnership"],
-      "description": "Which trusted group the maker belongs to. A tool led by a university and built with a company is a University-led partnership, and counts when it is open or free."
+               "Reviewed nonprofit", "Open-source foundation", "University-led partnership", "Independent developer"],
+      "description": "Which trusted group the maker belongs to. A tool led by a university and built with a company is a University-led partnership, and counts when it is open or free. An Independent developer (a named person or small team, not a company) counts only with the independent checks."
     },
     "partners": {"type": "string", "maxLength": 200, "description": "Other groups that build or fund it, such as a company partner."},
     "url": {"type": "string", "format": "uri", "pattern": "^https?://"},
@@ -56,12 +56,34 @@
     "languages": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
     "summary": {"type": "string", "minLength": 20, "maxLength": 420},
     "phet": {"type": "boolean", "description": "Show links to PhET's own browse pages by field."},
+    "independent": {
+      "type": "object", "additionalProperties": false,
+      "required": ["no_tracking", "no_paid_tiers", "no_data_sale", "privacy_policy", "contact"],
+      "description": "For an Independent developer only: what a maintainer confirmed on the tool's own pages, so nothing predatory or for-profit is listed.",
+      "properties": {
+        "no_tracking": {"const": true, "description": "No advertising or tracking cookies, no personalised (behavioural) ads, and no profiling of users. Any ads are listed in `ads`."},
+        "no_paid_tiers": {"const": true, "description": "Nothing to buy: no premium plan, upsells, or paid add-ons."},
+        "no_data_sale": {"const": true, "description": "Does not sell or share users' data."},
+        "privacy_policy": {"type": "string", "format": "uri", "pattern": "^https?://"},
+        "contact": {"type": "string", "minLength": 3, "maxLength": 200, "description": "How to reach the developer: a web page or email address."}
+      }
+    },
+    "ads": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "description": "The kinds of ads the tool shows, shown on its listing as Has ads. Only these kinds are allowed; personalised (tracking) ads never are. A tool with ads is not listed for K-12 (Elementary, Middle school, High school).",
+      "items": {"enum": ["Non-personalised display ads", "Sponsor messages", "Ads for the developer's other work"]}
+    },
     "review_note": {"type": "string", "maxLength": 300, "description": "A judgment call for a maintainer to confirm; shown to maintainers only."},
     "checked": {"type": "string", "format": "date"}
   },
   "allOf": [
     {"if": {"properties": {"kind": {"const": "Research tool for teaching"}}}, "then": {"required": ["teaching_materials"]}},
     {"if": {"properties": {"maker_type": {"const": "Federally funded project"}}}, "then": {"required": ["awards"]}},
-    {"if": {"properties": {"access": {"const": "Open"}}}, "then": {"required": ["license"]}}
+    {"if": {"properties": {"access": {"const": "Open"}}}, "then": {"required": ["license"]}},
+    {"if": {"properties": {"maker_type": {"const": "Independent developer"}}, "required": ["maker_type"]},
+     "then": {"required": ["independent"], "properties": {"extras": false}},
+     "else": {"properties": {"independent": false}}},
+    {"if": {"required": ["ads"]},
+     "then": {"properties": {"levels": {"not": {"contains": {"enum": ["Elementary", "Middle school", "High school"]}}}}}}
   ]
 }
